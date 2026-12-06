@@ -5,7 +5,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-06
+
 ### Changed
+
+- Update `chumsky` to 0.14.2 and the `gungraun` benchmark dev-dependency to 0.20.1.
 
 ## [0.5.0] - 2026-11-10
 
