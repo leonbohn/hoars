@@ -23,7 +23,7 @@ chumsky = { version = "0.14", default-features = false, features = ["std"] }
 [dev-dependencies]
 criterion = "0.8"
 # the runner (gungraun-runner) must have exactly this version
-gungraun = "=0.20.0"
+gungraun = "=0.20.1"
 
 [[bench]]
 name = "parse"
